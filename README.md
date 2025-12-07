@@ -186,7 +186,7 @@ frontend-CryptoStock/
 
 The application integrates with a backend API hosted at:
 ```
-https://crypto-and-stock-analysis-da-and-ag.vercel.app
+https://frontend-crypto-stock-analysis-dash.vercel.app
 ```
 
 ### Cryptocurrency Endpoints
