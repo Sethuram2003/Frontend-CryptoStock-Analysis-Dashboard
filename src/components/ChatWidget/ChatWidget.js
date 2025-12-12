@@ -3,7 +3,7 @@ import { MessageCircle, X, Send, Bot, User, RefreshCw } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import './ChatWidget.css';
 
-const BASE_URL = 'https://cse542-group16.live';
+const BASE_URL = 'http://178.156.209.160:8000';
 
 export const ChatWidget = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -59,7 +59,7 @@ export const ChatWidget = () => {
       if (!response.ok) throw new Error('Failed to get response');
 
       const data = await response.json();
-      
+
       const botMessage = {
         id: Date.now() + 1,
         text: data.message,
@@ -166,15 +166,15 @@ export const ChatWidget = () => {
                   <ReactMarkdown>{message.text}</ReactMarkdown>
                 </div>
                 <span className="message-time">
-                  {message.timestamp.toLocaleTimeString([], { 
-                    hour: '2-digit', 
-                    minute: '2-digit' 
+                  {message.timestamp.toLocaleTimeString([], {
+                    hour: '2-digit',
+                    minute: '2-digit'
                   })}
                 </span>
               </div>
             </div>
           ))}
-          
+
           {isLoading && (
             <div className="message message-bot">
               <div className="message-avatar">
@@ -189,7 +189,7 @@ export const ChatWidget = () => {
               </div>
             </div>
           )}
-          
+
           <div ref={messagesEndRef} />
         </div>
 
